@@ -1,0 +1,23 @@
+{
+    "name": "@dv0vd/vuepress-auto-description",
+    "version": "1.0.3",
+    "description": "VuePress 2 Meta Description Generator",
+    "main": "index.js",
+    "type": "module",
+    "keywords": [
+        "vuepress",
+        "vuepress-plugin",
+        "seo",
+        "description",
+        "meta"
+    ],
+    "author": {
+        "name": "Viacheslav Davydov",
+        "email": "dv0vd@dv0vd.xyz",
+        "url": "https://dv0vd.dev"
+    },
+    "license": "MIT",
+    "peerDependencies": {
+        "@vuepress/core": "^2.0.0-0"
+    }
+}
