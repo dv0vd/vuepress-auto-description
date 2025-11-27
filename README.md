@@ -1,4 +1,4 @@
-# @dv0vd/vuepress-auto-description
+# VuePress Auto Description
 
 Automatically generate meta description for VuePress 2 pages from your Markdown content.
 
